@@ -54,7 +54,7 @@ int main(int argc, char** argv)
     }*/
 
     // saving meth matrix
-    // std::string filepath_out_meth_data = "/nfs/scistore13/robingrp/human_data/adepope_preprocessing/VAMPBirtyhday/gVAMP/cpp_vamp/meth_data.bin";
+    // std::string filepath_out_meth_data = "/path/to/meth_data.bin";
     // mpi_store_vec_to_file(filepath_out_meth_data, meth_matrix, S*N, M*N);
     mpi_store_vec_to_file(opt.get_bed_file(), meth_matrix, S*N, M*N);
 
