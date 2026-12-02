@@ -46,7 +46,7 @@ int main(int argc, char** argv)
         int Mm = MS[2];
 
         // reading signal estimate from gmrm software
-        //const std::string true_beta_height = "/nfs/scistore13/robingrp/human_data/adepope_preprocessing/VAMPJune2022/height_true.txt";
+        //const std::string true_beta_height = "/path/to/height_true.txt";
         //std::vector<double> beta_true = read_vec_from_file(true_beta_height, M, S); //for smaller dataset
         
         std::string phenfp = (opt.get_phen_files())[0];
@@ -257,7 +257,7 @@ int main(int argc, char** argv)
         int S = MS[1];
         int Mm = MS[2];
 
-        //const std::string true_beta_height = "/nfs/scistore13/robingrp/human_data/adepope_preprocessing/VAMPJune2022/height_true.txt";
+        //const std::string true_beta_height = "/path/to/height_true.txt";
         //std::vector<double> beta_true = read_vec_from_file(true_beta_height, M, S);
   
         std::vector<double> beta_true = std::vector<double> (M, 0.0);
